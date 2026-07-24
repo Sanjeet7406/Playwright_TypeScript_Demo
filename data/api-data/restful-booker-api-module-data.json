@@ -1,0 +1,35 @@
+
+{
+    "content_type":"application/json; charset=utf-8",
+    "booking_id":"1",
+    "booking_id2":"2",
+    "booking_id3": "4",
+    "firstname":"Wish",
+    "create_booking":{
+               "firstname" : "Wish",
+              "lastname" : "Brown",
+              "totalprice" : 111,
+              "depositpaid" : true,
+              "bookingdates" : {
+              "checkin" : "2018-01-01",
+              "checkout" : "2019-01-01"
+          },
+            "additionalneeds" : "Breakfast"
+},
+        "update_booking":{
+        "firstname" : "Wish",
+        "lastname" : "youtube",
+         "totalprice" : 500,
+        "depositpaid" : true,
+         "bookingdates" : {
+        "checkin" : "2018-01-01",
+        "checkout" : "2019-01-01"
+    },
+    "additionalneeds" : "Breakfast"
+},
+"upadte_partial_booking" :  {
+     "firstname" : "Wish",
+        "lastname" : "infinite"
+}
+
+}

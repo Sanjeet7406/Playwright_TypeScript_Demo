@@ -1,0 +1,6 @@
+{
+   "wrong_username":"adminWrongUserName", 
+    "wrong_password" : "adminWrongPassword",
+   "invalid_credential_text" : "Invalid credentials"
+
+}
